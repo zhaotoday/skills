@@ -115,6 +115,9 @@
 - [De-AI-Prompt-Enhancer-Writer-Booster-SKILL](https://github.com/OUBIGFA/De-AI-Prompt-Enhancer-Writer-Booster-SKILL)
 - [qu-ai-wei](https://github.com/LifelongLazyLearner/qu-ai-wei)
 - [ximen-aimazi](https://github.com/ximencuisu/ximen-aimazi)
+- [human-writing](https://github.com/KKKKhazix/human-writing)
+- [lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)
+- [shuorenhua](https://github.com/MrGeDiao/shuorenhua)
 
 #### 逆向
 - [reverse-skill](https://github.com/zhaoxuya520/reverse-skill)
